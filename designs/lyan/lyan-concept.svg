@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#211b36"/></linearGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#171326"/><stop offset="1" stop-color="#39294f"/></linearGradient>
+ <linearGradient id="coat" x2="0" y2="1"><stop stop-color="#252735"/><stop offset="1" stop-color="#11131c"/></linearGradient>
+ <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#f1c9b7"/><stop offset="1" stop-color="#dba997"/></linearGradient>
+</defs>
+<rect width="1200" height="1500" fill="url(#bg)"/>
+<circle cx="600" cy="570" r="380" fill="#9b83c7" opacity=".06"/>
+<path d="M70 100H1130M70 1380H1130" stroke="#9c8ab8" opacity=".45"/>
+<text x="90" y="90" fill="#d9c9f5" font-family="Arial,sans-serif" font-size="28" letter-spacing="7">TWOR / CHARACTER CONCEPT 001</text>
+<text x="90" y="180" fill="#fff" font-family="Arial,sans-serif" font-size="76" font-weight="700">LYAN</text>
+<text x="94" y="225" fill="#b9adc9" font-family="Arial,sans-serif" font-size="23" letter-spacing="3">THE PROTAGONIST · FRONT VIEW</text>
+<!-- ground shadow -->
+<ellipse cx="600" cy="1285" rx="210" ry="28" fill="#05060b" opacity=".65"/>
+<!-- legs -->
+<path d="M493 910L704 910L690 1195L642 1260L594 1260L583 1040L566 1260L510 1260L477 1195Z" fill="#171923" stroke="#555263" stroke-width="5"/>
+<path d="M490 1180L565 1180L560 1260L488 1260L468 1300L565 1300L588 1275L579 1180Z" fill="#11131b" stroke="#777080" stroke-width="4"/>
+<path d="M625 1180L695 1180L704 1260L650 1260L631 1277L644 1300L745 1300L731 1268L690 1248L682 1180Z" fill="#11131b" stroke="#777080" stroke-width="4"/>
+<path d="M487 1300L567 1300L567 1320L462 1320L462 1310Z M644 1300L745 1300L750 1320L638 1320Z" fill="#090b12"/>
+<!-- torso shirt -->
+<path d="M475 485L725 485L788 890L735 980L465 980L412 890Z" fill="url(#coat)" stroke="#777080" stroke-width="6"/>
+<path d="M545 490L600 560L655 490L674 950L526 950Z" fill="#e7e3e7" stroke="#b9b1c1" stroke-width="4"/>
+<path d="M573 510L626 510L614 620L600 658L584 620Z" fill="#242330"/>
+<!-- blazer lapels -->
+<path d="M475 490L545 490L600 560L551 690L498 620Z" fill="#303240" stroke="#8a8294" stroke-width="4"/>
+<path d="M725 490L655 490L600 560L649 690L702 620Z" fill="#303240" stroke="#8a8294" stroke-width="4"/>
+<path d="M495 625L545 688L525 925L465 950L445 870Z M705 625L655 688L675 925L735 950L755 870Z" fill="#202330" stroke="#777080" stroke-width="4"/>
+<!-- tie -->
+<path d="M579 545L621 545L614 615L600 645L586 615Z M600 645L582 686L600 744L618 686Z" fill="#11131d" stroke="#5d5667" stroke-width="3"/>
+<!-- emblem -->
+<path d="M470 740L515 740L515 790Q492 820 470 790Z" fill="#171923" stroke="#c9c1d2" stroke-width="3"/>
+<path d="M492 750V795M478 772H506" stroke="#c9c1d2" stroke-width="5"/>
+<!-- arms -->
+<path d="M425 535L378 560L325 830L354 872L400 850L475 625Z" fill="#252735" stroke="#777080" stroke-width="5"/>
+<path d="M775 535L822 560L875 830L846 872L800 850L725 625Z" fill="#252735" stroke="#777080" stroke-width="5"/>
+<!-- gloves -->
+<path d="M325 830L354 872L400 850L414 902L390 944L340 940L305 895Z" fill="#10121b" stroke="#777080" stroke-width="4"/>
+<path d="M875 830L846 872L800 850L786 902L810 944L860 940L895 895Z" fill="#10121b" stroke="#777080" stroke-width="4"/>
+<!-- neck -->
+<path d="M555 420L645 420L655 510L600 555L545 510Z" fill="url(#skin)" stroke="#b47f7a" stroke-width="4"/>
+<!-- face -->
+<path d="M490 275Q600 220 710 275L698 430Q680 505 600 520Q520 505 502 430Z" fill="url(#skin)" stroke="#b47f7a" stroke-width="5"/>
+<!-- ears -->
+<ellipse cx="493" cy="390" rx="22" ry="38" fill="#dcae9e"/><ellipse cx="707" cy="390" rx="22" ry="38" fill="#dcae9e"/>
+<!-- hair cap -->
+<path d="M480 375Q440 255 520 205Q610 145 698 215Q760 275 720 405L690 350L665 270Q590 320 510 290L495 390Z" fill="url(#hair)" stroke="#625273" stroke-width="5"/>
+<!-- fringe -->
+<path d="M495 290Q530 250 567 266Q545 325 540 412Q520 390 505 435Q490 380 495 290Z" fill="#211a32"/>
+<path d="M555 255Q605 235 650 257Q622 320 612 405Q590 365 570 430Q550 355 555 255Z" fill="#2d2340"/>
+<path d="M650 265Q700 270 715 325L700 435Q680 390 665 370Q672 320 650 265Z" fill="#1b1729"/>
+<!-- visible eye -->
+<path d="M637 400Q663 382 685 399Q662 421 637 400Z" fill="#353746"/>
+<circle cx="662" cy="400" r="7" fill="#9aa2b8"/>
+<path d="M633 386L690 383" stroke="#332536" stroke-width="7" stroke-linecap="round"/>
+<!-- nose/mouth -->
+<path d="M612 420L605 448" stroke="#bd8d83" stroke-width="4" stroke-linecap="round"/>
+<path d="M615 474Q635 481 651 472" fill="none" stroke="#8f6268" stroke-width="4" stroke-linecap="round"/>
+<!-- back hair locks -->
+<path d="M490 320Q455 430 490 510L520 470L515 390Z M700 310Q745 420 710 510L680 470L690 390Z" fill="#211a32" stroke="#594766" stroke-width="4"/>
+<!-- annotations -->
+<g font-family="Arial,sans-serif">
+ <path d="M720 310L890 270H1050" fill="none" stroke="#b9a8d5" stroke-width="2"/>
+ <text x="900" y="250" fill="#e4d8f2" font-size="22">FRANJA LONGA</text>
+ <text x="900" y="278" fill="#a99bb9" font-size="17">cobre parcialmente um olho</text>
+ <path d="M740 620L900 650H1050" fill="none" stroke="#b9a8d5" stroke-width="2"/>
+ <text x="910" y="635" fill="#e4d8f2" font-size="22">BLAZER PRETO</text>
+ <text x="910" y="665" fill="#a99bb9" font-size="17">vivo cinza claro + emblema</text>
+ <path d="M840 900L900 970H1050" fill="none" stroke="#b9a8d5" stroke-width="2"/>
+ <text x="910" y="955" fill="#e4d8f2" font-size="22">LUVA ESCURA</text>
+ <text x="910" y="985" fill="#a99bb9" font-size="17">detalhe inspirado em Leon</text>
+ <path d="M480 1060L300 1120H100" fill="none" stroke="#b9a8d5" stroke-width="2"/>
+ <text x="95" y="1100" fill="#e4d8f2" font-size="22">CALÇA RETA</text>
+ <text x="95" y="1130" fill="#a99bb9" font-size="17">silhueta jovem e compacta</text>
+</g>
+<text x="90" y="1415" fill="#cfc4df" font-family="Arial,sans-serif" font-size="20" letter-spacing="2">PALETTE  ·  CHARCOAL / PURPLE-BLACK / COOL GREY / WHITE</text>
+<text x="90" y="1455" fill="#8f849e" font-family="Arial,sans-serif" font-size="16">CONCEPT BLOCKOUT · 2D VECTOR STUDY · NOT FINAL 3D MODEL</text>
+</svg>
