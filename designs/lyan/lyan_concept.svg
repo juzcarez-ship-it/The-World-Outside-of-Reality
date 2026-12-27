@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17152b"/><stop offset="1" stop-color="#34234b"/></linearGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#29233f"/><stop offset=".55" stop-color="#11111e"/><stop offset="1" stop-color="#51406c"/></linearGradient>
+ <linearGradient id="coat" x2="1" y2="1"><stop stop-color="#343747"/><stop offset="1" stop-color="#11131d"/></linearGradient>
+ <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#f4d4c9"/><stop offset="1" stop-color="#c99591"/></linearGradient>
+</defs>
+<rect width="720" height="1080" fill="url(#bg)"/>
+<circle cx="360" cy="390" r="270" fill="#76608f" opacity=".12"/>
+<path d="M0 870L720 690V1080H0Z" fill="#0b0d18" opacity=".55"/>
+<text x="48" y="72" fill="#d8c7ed" font-family="Arial,sans-serif" font-size="22" letter-spacing="6">TWOR / CHARACTER CONCEPT 001</text>
+<text x="48" y="132" fill="#fff" font-family="Arial,sans-serif" font-size="52" font-weight="700">LYAN</text>
+<text x="50" y="166" fill="#b8a9ce" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">THE PLAYER CHARACTER</text>
+<!-- legs -->
+<path d="M254 694L454 694L470 965L390 965L358 777L333 965L250 965Z" fill="#171923"/>
+<path d="M258 942L336 942L330 990L235 990L222 974Z" fill="#090b12"/>
+<path d="M390 942L466 942L493 978L485 990L382 990Z" fill="#090b12"/>
+<path d="M273 720L342 738L332 930L263 930Z" fill="#252936"/>
+<path d="M366 738L437 720L454 930L385 930Z" fill="#202431"/>
+<path d="M355 737L367 737L381 944L367 951L350 944Z" fill="#090b13"/>
+<!-- torso blazer -->
+<path d="M260 375L330 346L390 346L460 375L500 694L220 694Z" fill="url(#coat)" stroke="#77758a" stroke-width="3"/>
+<path d="M330 350L360 392L390 350L410 694L310 694Z" fill="#e6e4e8"/>
+<path d="M330 350L360 392L337 456L301 390Z" fill="#272b3a"/>
+<path d="M390 350L360 392L384 456L419 390Z" fill="#272b3a"/>
+<path d="M354 399L368 399L381 600L360 628L341 600Z" fill="#29202d"/>
+<path d="M360 418L369 438L364 555L355 555Z" fill="#8c3248"/>
+<!-- lapels -->
+<path d="M260 375L320 354L345 454L298 515L270 448Z" fill="#202432" stroke="#8c8b9a" stroke-width="3"/>
+<path d="M460 375L400 354L375 454L422 515L450 448Z" fill="#202432" stroke="#8c8b9a" stroke-width="3"/>
+<!-- crest -->
+<path d="M290 535L322 535L322 573L306 587L290 573Z" fill="#d9d5e4" opacity=".9"/>
+<path d="M306 542V577M295 559H317" stroke="#5c5272" stroke-width="4"/>
+<!-- neck -->
+<path d="M329 294L391 294L397 371L360 402L323 371Z" fill="url(#skin)"/>
+<!-- head -->
+<path d="M279 188Q294 117 361 117Q432 117 448 194L434 300Q415 360 360 365Q304 357 286 301Z" fill="url(#skin)" stroke="#9d777b" stroke-width="2"/>
+<!-- ears -->
+<path d="M282 244Q257 225 260 267Q264 293 287 287Z" fill="#d6aaa3"/>
+<path d="M442 244Q466 225 463 267Q459 293 437 287Z" fill="#d6aaa3"/>
+<!-- hair back -->
+<path d="M272 267Q244 159 300 108Q344 69 407 95Q474 123 465 235L447 327L426 285L416 178L369 152L315 181L300 294L282 340Z" fill="url(#hair)"/>
+<!-- hair fringe -->
+<path d="M270 236Q260 131 331 99Q396 69 445 131Q412 118 392 146Q368 177 348 204Q360 153 345 142Q327 190 296 220L289 278L270 298Z" fill="#181625"/>
+<path d="M294 217Q338 164 346 125Q366 169 344 229Q328 269 300 292Z" fill="#342943"/>
+<path d="M345 209Q386 157 420 141Q408 208 380 251Q355 282 330 296Z" fill="#211d31"/>
+<path d="M397 167Q435 151 450 188L438 275L416 298L407 238Z" fill="#141522"/>
+<!-- visible eye -->
+<path d="M371 257Q395 239 418 255Q399 275 376 268Z" fill="#e7e1e9"/>
+<ellipse cx="398" cy="258" rx="7" ry="10" fill="#54596a"/>
+<path d="M371 252Q397 232 420 250" fill="none" stroke="#332a3b" stroke-width="6" stroke-linecap="round"/>
+<!-- hidden eye fringe -->
+<path d="M292 257Q316 240 343 254" fill="none" stroke="#5a4b70" stroke-width="3" opacity=".5"/>
+<!-- nose and mouth -->
+<path d="M359 267L353 291L364 293" fill="none" stroke="#ad817f" stroke-width="3" stroke-linecap="round"/>
+<path d="M365 316Q381 321 392 314" fill="none" stroke="#805c68" stroke-width="3" stroke-linecap="round"/>
+<!-- glove and hands in pockets -->
+<path d="M220 520Q190 543 198 604L218 664L253 649L245 588L270 548Z" fill="#171923"/>
+<path d="M198 604L217 664L246 650L235 614Z" fill="#171923" stroke="#8b8797" stroke-width="2"/>
+<path d="M500 520Q530 543 522 604L502 664L467 649L475 588L450 548Z" fill="#171923"/>
+<path d="M467 649L502 664L522 604L485 614Z" fill="#171923"/>
+<!-- glove on left hand -->
+<path d="M205 621L220 663L246 650L235 615Z" fill="#090b12" stroke="#a7a1b4" stroke-width="2"/>
+<path d="M215 635L236 628" stroke="#777287" stroke-width="2"/>
+<!-- seams -->
+<path d="M239 689H481" stroke="#7f7c8d" stroke-width="3" opacity=".7"/>
+<path d="M260 700L250 930M460 700L470 930" stroke="#5d5c6b" stroke-width="2" opacity=".5"/>
+<text x="48" y="1030" fill="#c9bdd8" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">1.72 M  /  BLACK-PURPLE HAIR  /  DARK SCHOOL UNIFORM</text>
+</svg>
