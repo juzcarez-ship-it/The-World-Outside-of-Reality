@@ -1,53 +1,36 @@
 newmtl skin
 Kd 0.88 0.68 0.56
-Ka 0.12 0.09 0.08
 Ks 0.18 0.18 0.18
 Ns 24
-
 newmtl hair
 Kd 0.055 0.035 0.09
-Ka 0.01 0.008 0.02
 Ks 0.3 0.25 0.38
 Ns 45
-
 newmtl blazer
 Kd 0.035 0.04 0.065
-Ka 0.008 0.01 0.018
 Ks 0.2 0.2 0.24
 Ns 28
-
 newmtl shirt
 Kd 0.88 0.88 0.9
-Ka 0.12 0.12 0.13
 Ks 0.1 0.1 0.1
 Ns 18
-
 newmtl tie
 Kd 0.045 0.035 0.06
-Ka 0.01 0.008 0.015
 Ks 0.2 0.2 0.2
 Ns 22
-
 newmtl trousers
 Kd 0.025 0.03 0.05
-Ka 0.006 0.008 0.015
 Ks 0.15 0.15 0.18
 Ns 20
-
 newmtl shoe
 Kd 0.018 0.018 0.022
-Ka 0.004 0.004 0.006
 Ks 0.35 0.35 0.38
 Ns 55
-
 newmtl glove
 Kd 0.025 0.025 0.035
-Ka 0.006 0.006 0.008
 Ks 0.25 0.25 0.3
 Ns 35
-
 newmtl eyes
 Kd 0.16 0.17 0.21
-Ka 0.02 0.02 0.03
 Ks 0.25 0.25 0.3
 Ns 40
